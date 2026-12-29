@@ -1,0 +1,45 @@
+engine,mutant,class,model,n_pairs,n_failed,flag_exact,diff_exact,killed_exact,rels_exact,flag_textsim,diff_textsim,killed_textsim,rels_textsim,flag_fixedtol,diff_fixedtol,killed_fixedtol,rels_fixedtol,flag_margin,diff_margin,killed_margin,rels_margin
+llamacpp,L01_kv_tailrm_offby1,cache-offset,Qwen2.5-1.5B-Instruct,560,240,285,237,1,cont prefix spec,242,237,1,cont prefix spec,436,134,1,cont prefix spec,240,239,1,cont prefix spec
+llamacpp,L01_kv_tailrm_offby1,cache-offset,SmolLM2-360M-Instruct,560,241,290,234,1,cont prefix spec,245,237,1,cont prefix spec,424,129,1,batch cont prefix spec,242,239,1,cont prefix spec
+llamacpp,L02_causal_mask,mask,Qwen2.5-1.5B-Instruct,560,0,345,302,1,backend batch chunk cont prefix spec,314,312,1,backend batch chunk cont prefix spec,451,154,1,batch chunk cont prefix spec,376,375,1,backend batch chunk cont prefix spec
+llamacpp,L02_causal_mask,mask,SmolLM2-360M-Instruct,560,3,280,241,1,backend batch chunk cont prefix spec,199,195,1,backend batch chunk cont prefix spec,462,170,1,batch chunk cont prefix spec,302,300,1,backend batch chunk cont prefix spec
+llamacpp,L03_prefix_extra,prefix-match,Qwen2.5-1.5B-Instruct,560,30,113,67,1,backend batch chunk cont prefix rep spec,72,69,1,backend batch chunk cont prefix rep spec,330,44,1,batch cont prefix rep spec,89,88,1,backend batch chunk cont prefix rep spec
+llamacpp,L03_prefix_extra,prefix-match,SmolLM2-360M-Instruct,560,33,120,65,1,backend batch chunk cont prefix rep spec,67,60,1,backend batch chunk cont prefix rep spec,323,38,1,batch chunk cont prefix rep spec,92,89,1,backend batch chunk cont prefix rep spec
+llamacpp,L04_spec_rollback,spec-rollback,Qwen2.5-1.5B-Instruct,560,80,125,79,1,spec,82,79,1,spec,385,85,1,cont prefix spec,80,79,1,spec
+llamacpp,L04_spec_rollback,spec-rollback,SmolLM2-360M-Instruct,560,82,136,80,1,prefix spec,88,80,1,spec,366,72,1,batch cont prefix spec,83,80,1,spec
+llamacpp,L05_batch_index,batch,Qwen2.5-1.5B-Instruct,560,0,87,41,1,batch cont prefix,44,41,1,batch cont prefix,317,19,1,batch cont prefix,41,40,1,batch
+llamacpp,L05_batch_index,batch,SmolLM2-360M-Instruct,560,2,96,40,1,batch prefix,47,39,1,batch,316,21,1,batch cont prefix,43,40,1,batch
+llamacpp,L06_cpu_rmsnorm_eps,backend,Qwen2.5-1.5B-Instruct,560,0,64,26,1,backend cont prefix,9,6,1,backend cont prefix,306,10,1,cont prefix,21,20,1,backend
+llamacpp,L06_cpu_rmsnorm_eps,backend,SmolLM2-360M-Instruct,560,2,56,13,1,backend prefix,10,4,1,backend,302,8,1,batch cont prefix,3,1,1,backend
+llamacpp,L07_metal_rmsnorm_eps,backend,Qwen2.5-1.5B-Instruct,560,0,71,30,1,backend batch chunk cont prefix spec,14,14,1,backend batch chunk cont prefix spec,304,39,1,batch chunk cont prefix spec,24,24,1,backend spec
+llamacpp,L07_metal_rmsnorm_eps,backend,SmolLM2-360M-Instruct,560,3,65,14,1,backend batch chunk cont prefix spec,12,4,1,chunk prefix spec,301,39,1,batch chunk cont prefix spec,4,1,1,chunk
+llamacpp,L08_kq_scale_shared,control,Qwen2.5-1.5B-Instruct,560,0,50,2,1,cont prefix,7,2,1,cont prefix,305,10,1,cont prefix,1,0,0,
+llamacpp,L08_kq_scale_shared,control,SmolLM2-360M-Instruct,560,0,75,34,1,backend batch chunk cont prefix spec,2,2,1,prefix,323,57,1,batch chunk cont prefix spec,5,4,1,batch chunk spec
+mlx,M01_trim_offby1,cache-offset,Qwen2.5-1.5B-Instruct,480,0,265,138,1,cont prefix spec,67,61,1,cont prefix spec,390,89,1,cont prefix,157,146,1,cont prefix spec
+mlx,M01_trim_offby1,cache-offset,SmolLM2-360M-Instruct,480,0,258,117,1,cont prefix spec,73,69,1,cont prefix spec,390,80,1,cont,181,180,1,cont prefix spec
+mlx,M02_causal_offset,mask,Qwen2.5-1.5B-Instruct,480,0,263,131,1,chunk prefix spec,50,45,1,chunk prefix spec,310,9,1,prefix,123,114,1,chunk prefix spec
+mlx,M02_causal_offset,mask,SmolLM2-360M-Instruct,480,0,259,113,1,chunk prefix spec,47,43,1,chunk prefix spec,310,0,0,,164,163,1,chunk prefix spec
+mlx,M03_leftpad_mask,mask,Qwen2.5-1.5B-Instruct,480,0,155,28,1,batch,9,7,1,batch,301,0,0,,37,26,1,batch
+mlx,M03_leftpad_mask,mask,SmolLM2-360M-Instruct,480,0,163,22,1,batch,6,1,1,batch,310,0,0,,26,25,1,batch
+mlx,M04_batch_filter_shift,batch,Qwen2.5-1.5B-Instruct,480,1,161,28,1,batch,17,10,1,batch,301,0,0,,42,31,1,batch
+mlx,M04_batch_filter_shift,batch,SmolLM2-360M-Instruct,480,1,166,19,1,batch,7,2,1,batch,310,0,0,,30,29,1,batch
+mlx,M05_spec_rewind,spec-rollback,Qwen2.5-1.5B-Instruct,480,0,184,51,1,spec,16,9,1,spec,301,0,0,,72,61,1,spec
+mlx,M05_spec_rewind,spec-rollback,SmolLM2-360M-Instruct,480,0,188,41,1,spec,9,4,1,spec,310,0,0,,67,66,1,spec
+mlx,M06_spec_draft_rewind,control,Qwen2.5-1.5B-Instruct,480,0,133,0,0,,7,0,0,,301,0,0,,11,0,0,
+mlx,M06_spec_draft_rewind,control,SmolLM2-360M-Instruct,480,0,148,0,0,,5,0,0,,310,0,0,,1,0,0,
+mlx,M07_prefix_trim,prefix-match,Qwen2.5-1.5B-Instruct,480,0,160,33,1,prefix,10,3,1,prefix,310,9,1,prefix,17,6,1,prefix
+mlx,M07_prefix_trim,prefix-match,SmolLM2-360M-Instruct,480,0,164,22,1,prefix,11,7,1,prefix,310,0,0,,35,34,1,prefix
+mlx,M08_prefix_restlen,prefix-match,Qwen2.5-1.5B-Instruct,480,0,166,36,1,prefix,13,6,1,prefix,310,9,1,prefix,30,19,1,prefix
+mlx,M08_prefix_restlen,prefix-match,SmolLM2-360M-Instruct,480,0,174,30,1,prefix,15,12,1,prefix,310,0,0,,39,38,1,prefix
+mlx,M09_prefill_drop,prefill,Qwen2.5-1.5B-Instruct,480,68,164,31,1,chunk,74,67,1,chunk,301,0,0,,78,67,1,chunk
+mlx,M09_prefill_drop,prefill,SmolLM2-360M-Instruct,480,69,182,34,1,chunk,74,69,1,chunk,310,0,0,,70,69,1,chunk
+mlx,M10_rope_decode,position,Qwen2.5-1.5B-Instruct,480,0,133,0,0,,7,0,0,,301,0,0,,11,0,0,
+mlx,M10_rope_decode,position,SmolLM2-360M-Instruct,480,0,178,86,1,batch chunk prefix spec,12,11,1,chunk prefix spec,310,0,0,,41,41,1,chunk prefix spec
+mlx,M11_rope_shift_global,control,Qwen2.5-1.5B-Instruct,480,0,133,0,0,,7,0,0,,301,0,0,,11,0,0,
+mlx,M11_rope_shift_global,control,SmolLM2-360M-Instruct,480,0,133,51,1,batch chunk prefix spec,6,3,1,chunk prefix,310,0,0,,0,0,0,
+mlx,M12_sdpa_scale,control,Qwen2.5-1.5B-Instruct,480,0,156,78,1,batch chunk prefix spec,5,3,1,batch,301,0,0,,3,1,1,chunk
+mlx,M12_sdpa_scale,control,SmolLM2-360M-Instruct,480,0,162,67,1,batch chunk prefix spec,8,7,1,batch chunk prefix spec,310,0,0,,2,2,1,batch spec
+mlx,M13_chunk_key_round,numeric,Qwen2.5-1.5B-Instruct,480,0,166,56,1,chunk prefix spec,6,1,1,prefix,310,9,1,prefix,18,8,1,spec
+mlx,M13_chunk_key_round,numeric,SmolLM2-360M-Instruct,480,0,184,57,1,chunk prefix spec,5,3,1,prefix,310,0,0,,5,5,1,spec
+mlx,M14_batch_logit_scale,numeric,Qwen2.5-1.5B-Instruct,480,0,134,1,1,batch,7,0,0,,301,0,0,,13,2,1,batch
+mlx,M14_batch_logit_scale,numeric,SmolLM2-360M-Instruct,480,0,148,0,0,,5,0,0,,310,0,0,,6,5,1,batch

@@ -1,0 +1,6 @@
+kappa,clean_fa,clean_n,kills_mlx/real,rows_mlx/real,detections_mlx/real,kills_llamacpp/real,rows_llamacpp/real,detections_llamacpp/real,kills_mlx/control,rows_mlx/control,detections_mlx/control,kills_llamacpp/control,rows_llamacpp/control,detections_llamacpp/control
+1.0,105,6240,21,22,1339,14,14,1734,3,6,17,1,2,11
+1.25,53,6240,21,22,1231,14,14,1656,3,6,9,1,2,5
+1.5,31,6240,21,22,1135,14,14,1615,2,6,3,1,2,4
+2.0,8,6240,19,22,994,14,14,1558,1,6,1,1,2,1
+3.0,4,6240,18,22,767,13,14,1502,1,6,1,0,2,0

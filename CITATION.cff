@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this companion archive, please cite the manuscript referenced under preferred-citation."
+title: "Companion archive for: Drift or Defect? Margin-Aware Metamorphic Oracles for Testing LLM Inference Engines"
+type: dataset
+license: CC-BY-4.0
+authors:
+  - family-names: Chukkapalli
+    given-names: Divya
+    orcid: "https://orcid.org/0009-0005-4691-3395"
+    affiliation: "Microsoft Corporation, Apex, NC, USA"
+preferred-citation:
+  type: article
+  title: "Drift or Defect? Margin-Aware Metamorphic Oracles for Testing LLM Inference Engines"
+  authors:
+    - family-names: Chukkapalli
+      given-names: Divya
+  year: 2026
+  journal: "International Journal of Software Engineering and Knowledge Engineering (submitted)"

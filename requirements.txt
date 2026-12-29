@@ -1,0 +1,12 @@
+# Python 3.12 on Apple silicon (macOS). The analysis (analyze.py, paper_numbers.py, oracle.py)
+# needs only the standard library; these pins are for the run drivers.
+mlx==0.33.0
+mlx-metal==0.33.0
+mlx-lm==0.32.2
+transformers==5.27.1
+tokenizers==0.23.3
+huggingface_hub==2.8.0
+Jinja2==3.1.6
+numpy==2.5.5
+# llama.cpp: build ggml-org/llama.cpp at commit a1798caa (cmake -B build && cmake --build build
+# --target llama-server llama-quantize); legacy trees for B1/B5 via harness/legacy/build_legacy.sh.
