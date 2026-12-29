@@ -3,7 +3,7 @@
 **Paper:** Drift or Defect? Margin-Aware Metamorphic Oracles for Testing LLM Inference Engines
 **Author:** Divya Chukkapalli
 **Venue:** International Journal of Software Engineering and Knowledge Engineering (submitted)
-**Archive DOI:** to be added at deposit
+**Archive DOI:** [10.5281/zenodo.25739756](https://doi.org/10.5281/zenodo.25739756) (concept DOI; v1.0.0: 10.5281/zenodo.25739757); mirror <https://github.com/divya0795/metamorphic-oracles-llm-engines-companion>
 
 The artifact supports two levels of reproduction:
 

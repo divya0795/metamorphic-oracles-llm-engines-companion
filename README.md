@@ -1,5 +1,7 @@
 # Companion archive: Drift or Defect? Margin-Aware Metamorphic Oracles for Testing LLM Inference Engines
 
+**Deposit.** Permanently archived on Zenodo under the concept DOI [10.5281/zenodo.25739756](https://doi.org/10.5281/zenodo.25739756) (always resolves to the latest version; v1.0.0: [10.5281/zenodo.25739757](https://doi.org/10.5281/zenodo.25739757)). Source mirror: <https://github.com/divya0795/metamorphic-oracles-llm-engines-companion>.
+
 This archive holds everything behind the paper's numbers: the test harness, the seeded faults,
 the prompt set, the per-run records and the scripts that turn the records into every table and
 figure in the text.
