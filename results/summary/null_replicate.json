@@ -1,0 +1,91 @@
+{
+ "builds": [
+  {
+   "build": "mut/llamacpp/L00_null/Qwen2.5-1.5B-Instruct/Q8_0",
+   "clean_exact": 48,
+   "clean_gtol": 0,
+   "clean_gtol_env": 0,
+   "clean_head": 0,
+   "clean_margin": 1,
+   "clean_textsim_matched": 0,
+   "clean_topk": 0,
+   "diff_exact": 2,
+   "diff_exact_by_relation": {
+    "cont": 1,
+    "prefix": 1
+   },
+   "diff_gtol": 0,
+   "diff_gtol_by_relation": {},
+   "diff_gtol_env": 0,
+   "diff_gtol_env_by_relation": {},
+   "diff_head": 0,
+   "diff_head_by_relation": {},
+   "diff_margin": 0,
+   "diff_margin_by_relation": {},
+   "diff_textsim_matched": 0,
+   "diff_textsim_matched_by_relation": {},
+   "diff_topk": 0,
+   "diff_topk_by_relation": {},
+   "flag_exact": 48,
+   "flag_gtol": 0,
+   "flag_gtol_env": 0,
+   "flag_head": 0,
+   "flag_margin": 1,
+   "flag_textsim_matched": 0,
+   "flag_topk": 0,
+   "missing_vs_clean": 0,
+   "n_failed": 0,
+   "n_pairs": 560
+  },
+  {
+   "build": "mut/llamacpp/L00_null/SmolLM2-360M-Instruct/Q8_0",
+   "clean_exact": 56,
+   "clean_gtol": 2,
+   "clean_gtol_env": 2,
+   "clean_head": 2,
+   "clean_margin": 3,
+   "clean_textsim_matched": 8,
+   "clean_topk": 2,
+   "diff_exact": 1,
+   "diff_exact_by_relation": {
+    "prefix": 1
+   },
+   "diff_gtol": 0,
+   "diff_gtol_by_relation": {},
+   "diff_gtol_env": 0,
+   "diff_gtol_env_by_relation": {},
+   "diff_head": 0,
+   "diff_head_by_relation": {},
+   "diff_margin": 0,
+   "diff_margin_by_relation": {},
+   "diff_textsim_matched": 0,
+   "diff_textsim_matched_by_relation": {},
+   "diff_topk": 0,
+   "diff_topk_by_relation": {},
+   "flag_exact": 57,
+   "flag_gtol": 2,
+   "flag_gtol_env": 2,
+   "flag_head": 2,
+   "flag_margin": 3,
+   "flag_textsim_matched": 8,
+   "flag_topk": 2,
+   "missing_vs_clean": 0,
+   "n_failed": 2,
+   "n_pairs": 560
+  }
+ ],
+ "gtol_tau": {
+  "gtol": 2.125,
+  "gtol_env": 2.125
+ },
+ "oracles": [
+  "exact",
+  "textsim_matched",
+  "topk",
+  "gtol",
+  "gtol_env",
+  "head",
+  "margin"
+ ],
+ "textsim_matched_threshold": 0.234375
+}

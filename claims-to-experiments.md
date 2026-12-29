@@ -47,3 +47,4 @@ comes from. All values are reproduced exactly from `results/runs.tar.xz` (AE_REA
 | C38 | Calibration folds B and C: 17 and 27 clean alarms; kills on common prompts change by at most 2 | Sec. 5.1 | r3_extra `folds` | as stated | reproduced |
 | C39 | Bound bootstrap: median 2.5th percentile = 0.67 of the bound; 10 of 60 nonzero bounds exceed the next calibration value by over half | Sec. 7 (second part); companion | r3_extra `eps_bootstrap` | as stated | reproduced |
 | C40 | MLX CPU backend 199-340x its GPU source run per configuration | Sec. 5.4 | `cost.csv` `ratio_to_src` | as stated | reproduced |
+| C41 | Clean-vs-clean llama.cpp replicate: two pristine rebuilds, margin oracle 0 pairs flagged only on the replicate, exact match 2 and 1 | Sec. 6, Sec. 8 (with L08 on Qwen: three builds, exact 5 pairs) | `null_replicate.json` `diff_*` | margin 0/0, exact 2/1 | reproduced |

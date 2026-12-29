@@ -18,6 +18,8 @@ figure in the text.
 | `mutants/mlx_mutants.py`, `mutants/llamacpp_mutants.py` | The 22 seeded faults (14 MLX-LM, 8 llama.cpp) as exact text edits |
 | `data/prompts.jsonl` | 240 Dolly-15k prompts (8 categories x 30, seed 4101) with their calibration/evaluation split |
 | `results/runs.tar.xz` | All 47,160 run records (clean 10,800; mutants 25,920; replays 10,440), JSONL |
+| `results/null_runs.tar.xz` | Clean-vs-clean llama.cpp replicate (added in v1.0.2): two rebuilds of the unmodified tree, 1,120 pairs, with build provenance |
+| `harness/run_null_replicate.sh`, `harness/null_replicate.py` | Run and score the replicate (`results/summary/null_replicate.json`) |
 | `results/summary/` | The derived tables (`clean_false_alarms.csv`, `mutant_kills.csv`, `hist.csv`, `cost.csv`, ...) and `paper_numbers.json` |
 | `AE_README.md` | How to reproduce the analysis (minutes, any machine) and the runs (hours, Apple silicon) |
 | `claims-to-experiments.md` | Each claim in the paper, the script that produces it and the value it gives |

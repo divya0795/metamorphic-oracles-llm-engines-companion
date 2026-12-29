@@ -64,8 +64,18 @@ cmp /tmp/r/summary/r1_extra.json results/summary/r1_extra.json && echo identical
 python3 harness/r3_analysis.py /tmp/r      # summary/r3_extra.json (control-set kill rule, discriminating
                                            # pairs, calibration-fold rotation, bound bootstrap)
 cmp /tmp/r/summary/r3_extra.json results/summary/r3_extra.json && echo identical
+tar xJf results/null_runs.tar.xz -C /tmp/r   # clean-vs-clean llama.cpp replicate (2026-12-29)
+python3 harness/null_replicate.py /tmp/r   # summary/null_replicate.json (two pristine a1798caa rebuilds,
+                                           # scored like mutants against the clean campaign)
+cmp /tmp/r/summary/null_replicate.json results/summary/null_replicate.json && echo identical
 python3 harness/make_tables.py /tmp/r      # LaTeX rows of Tables 2-4 (the "R1" blocks are the paper's)
 ```
+
+The null replicate (reviewer item M8) was run on 2026-12-29 by `harness/studio/wait_then_null.sh`,
+which calls `harness/run_null_replicate.sh`: the mutant protocol on the pristine `llama-server` of
+commit a1798caa, built in a separate tree from the clean campaign's binary (hashes in
+`null/PROVENANCE.txt` inside the archive). Pairs flagged only on the replicate: exact match 2 (Qwen)
+and 1 (SmolLM2); every log-probability oracle 0 on both.
 
 The paper calls the calibration multiplier lambda; the code calls it `kappa` (default 1.5).
 
