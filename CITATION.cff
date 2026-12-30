@@ -8,6 +8,10 @@ authors:
     given-names: Divya
     orcid: "https://orcid.org/0009-0005-4691-3395"
     affiliation: "Microsoft Corporation, Apex, NC, USA"
+  - family-names: Mishra
+    given-names: Sanjay
+    orcid: "https://orcid.org/0009-0006-7854-996X"
+    affiliation: "Fidelity Investments, Raleigh, NC, USA"
 repository-code: "https://github.com/divya0795/metamorphic-oracles-llm-engines-companion"
 identifiers:
   - type: doi
@@ -22,5 +26,7 @@ preferred-citation:
   authors:
     - family-names: Chukkapalli
       given-names: Divya
+    - family-names: Mishra
+      given-names: Sanjay
   year: 2026
   journal: "International Journal of Software Engineering and Knowledge Engineering (submitted)"
